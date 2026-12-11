@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eduard Pironkov — веб-розробник: лендинги та сайти-візитки</title>
+  <meta name="description" content="Роблю лендинги, сайти-візитки, правки й адаптив під телефони. Швидко, акуратно, з показом результату на кожному кроці.">
+  <meta property="og:title" content="Eduard Pironkov — веб-розробник">
+  <meta property="og:description" content="Лендинги, сайти-візитки, правки й адаптив. Дві живі роботи в портфоліо.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Oswald:wght@400;500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="На початок">
+      <span class="logo__mark">&lt;/&gt;</span>
+      <span class="logo__text">Eduard</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основне меню">
+      <a href="#services">Послуги</a>
+      <a href="#works">Роботи</a>
+      <a href="#prices">Ціни</a>
+      <a href="#process">Як працюю</a>
+      <a href="#contacts" class="btn btn--small">Написати</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== Перший екран ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text reveal">
+        <p class="status"><span class="status__dot"></span>Вільний для нових замовлень</p>
+        <p class="signature" aria-label="Eduard Pironkov"><span>Eduard</span><span>Pironkov</span></p>
+        <h1>Роблю сайти, які <span class="accent">приводять клієнтів</span>, а не просто існують</h1>
+        <p class="hero__lead">
+          Привіт! Я <strong>Едуард</strong>, веб-розробник. Створюю лендинги та сайти-візитки
+          для малого бізнесу, виправляю й доробляю існуючі сайти, роблю так, щоб усе гарно працювало на телефоні.
+        </p>
+        <div class="hero__actions">
+          <a href="#works" class="btn">Подивитися роботи</a>
+          <a href="#contacts" class="btn btn--ghost">Обговорити проєкт</a>
+        </div>
+        <ul class="hero__facts">
+          <li><b>від 3 днів</b><span>лендинг під ключ</span></li>
+          <li><b>100%</b><span>адаптив під телефони</span></li>
+          <li><b>0 грн</b><span>за хостинг на старті</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__photo reveal">
+        <span class="hero__word" aria-hidden="true">WEB</span>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="hero__ring" aria-hidden="true"></div>
+        <!-- ФОТО: файл photo.png поруч з index.html (вирізаний, з прозорим фоном) -->
+        <picture><source srcset="photo.webp" type="image/webp"><img class="hero__img" src="photo.png" alt="Eduard Pironkov, веб-розробник" width="425" height="1222" fetchpriority="high"></picture>
+        <div class="hero__chip hero__chip--one"><i></i>Швидке завантаження</div>
+        <div class="hero__chip hero__chip--two"><i></i>Mobile first</div>
+        <div class="hero__chip hero__chip--three"><span>&lt;/&gt;</span> HTML · CSS · JS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Послуги ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Послуги</p>
+        <h2>Чим можу допомогти</h2>
+        <p>Беру невеликі й середні задачі, які можна зробити швидко і якісно.</p>
+      </div>
+      <div class="grid grid--4">
+        <article class="service reveal">
+          <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/></svg></div>
+          <h3>Лендинг</h3>
+          <p>Одна сторінка під послугу, акцію чи заклад: перший екран, переваги, ціни, відгуки, форма заявки.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h6l2 2h8v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 7V5a1 1 0 0 1 1-1h4l2 2"/></svg></div>
+          <h3>Сайт-візитка</h3>
+          <p>Кілька сторінок про компанію чи спеціаліста: послуги, роботи, контакти, карта.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Правки й доробки</h3>
+          <p>Змінити тексти й ціни, додати блок чи форму, полагодити те, що «з’їхало» або не працює.</p>
+        </article>
+        <article class="service reveal">
+          <div class="service__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div>
+          <h3>Адаптив</h3>
+          <p>Зроблю так, щоб старий сайт нормально виглядав і працював на телефонах і планшетах.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Роботи ===== -->
+  <section class="section section--dark" id="works">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow eyebrow--light">Портфоліо</p>
+        <h2>Роботи, які можна відкрити й «помацати»</h2>
+        <p>Обидва сайти живі: можна натискати кнопки, фільтри й форми.</p>
+      </div>
+
+      <div class="works">
+        <!-- Робота 1 -->
+        <article class="work reveal">
+          <a class="work__preview work__preview--travel" href="https://edik0023.github.io/orienteer/" target="_blank" rel="noopener" aria-label="Відкрити сайт Orienteer Travel">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span>edik0023.github.io/orienteer</span></div>
+              <svg class="browser__screen" viewBox="0 0 480 300" role="img" aria-label="Схематичне прев’ю сайту турагенції">
+                <rect width="480" height="300" fill="#fdf8ee"/>
+                <rect width="480" height="34" fill="#fffdf8"/>
+                <circle cx="22" cy="17" r="7" fill="#2b9a9c"/>
+                <rect x="34" y="12" width="70" height="10" rx="5" fill="#154c53"/>
+                <rect x="250" y="13" width="36" height="8" rx="4" fill="#c7d6d3"/>
+                <rect x="294" y="13" width="36" height="8" rx="4" fill="#c7d6d3"/>
+                <rect x="338" y="13" width="36" height="8" rx="4" fill="#c7d6d3"/>
+                <rect x="400" y="9" width="62" height="16" rx="8" fill="#2b9a9c"/>
+                <rect x="0" y="34" width="480" height="128" fill="#154c53"/>
+                <path d="M0 140 Q120 105 240 132 T480 118 V162 H0Z" fill="#1b7479"/>
+                <path d="M0 152 Q140 128 260 148 T480 140 V162 H0Z" fill="#2b9a9c"/>
+                <circle cx="404" cy="72" r="20" fill="#e9b84e"/>
+                <rect x="28" y="58" width="210" height="16" rx="4" fill="#fffdf8"/>
+                <rect x="28" y="80" width="160" height="16" rx="4" fill="#fffdf8"/>
+                <rect x="28" y="104" width="190" height="7" rx="3.5" fill="#cfe9e4"/>
+                <rect x="40" y="178" width="400" height="34" rx="17" fill="#fffdf8" stroke="#cfe9e4"/>
+                <rect x="58" y="190" width="70" height="10" rx="5" fill="#c7d6d3"/>
+                <rect x="148" y="190" width="70" height="10" rx="5" fill="#c7d6d3"/>
+                <rect x="238" y="190" width="70" height="10" rx="5" fill="#c7d6d3"/>
+                <rect x="360" y="183" width="74" height="24" rx="12" fill="#e9b84e"/>
+                <g>
+                  <rect x="28" y="226" width="134" height="62" rx="10" fill="#fffdf8" stroke="#e6f4f1"/>
+                  <rect x="28" y="226" width="134" height="34" rx="10" fill="#f4b9c4"/>
+                  <rect x="38" y="268" width="70" height="7" rx="3.5" fill="#154c53"/>
+                  <rect x="173" y="226" width="134" height="62" rx="10" fill="#fffdf8" stroke="#e6f4f1"/>
+                  <rect x="173" y="226" width="134" height="34" rx="10" fill="#c9d8a0"/>
+                  <rect x="183" y="268" width="80" height="7" rx="3.5" fill="#154c53"/>
+                  <rect x="318" y="226" width="134" height="62" rx="10" fill="#fffdf8" stroke="#e6f4f1"/>
+                  <rect x="318" y="226" width="134" height="34" rx="10" fill="#cfe9e4"/>
+                  <rect x="328" y="268" width="60" height="7" rx="3.5" fill="#154c53"/>
+                </g>
+              </svg>
+            </div>
+          </a>
+          <div class="work__body">
+            <p class="work__type">Концепт · турагенція</p>
+            <h3>Orienteer Travel</h3>
+            <p>Сайт для пошуку й бронювання турів. Відвідувач обирає напрямок і дати, фільтрує тури за ціною й країною, кладе їх у кошик і оформлює замовлення у три кроки.</p>
+            <ul class="tags">
+              <li>Пошук і фільтри</li><li>Кошик</li><li>Оформлення у 3 кроки</li><li>Адаптив</li>
+            </ul>
+            <a class="link" href="https://edik0023.github.io/orienteer/" target="_blank" rel="noopener">Відкрити сайт <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Робота 2 -->
+        <article class="work reveal">
+          <a class="work__preview work__preview--coffee" href="https://midnaturka.netlify.app/" target="_blank" rel="noopener" aria-label="Відкрити сайт Мідна турка">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span>midnaturka.netlify.app</span></div>
+              <svg class="browser__screen" viewBox="0 0 480 300" role="img" aria-label="Схематичне прев’ю лендингу кав’ярні">
+                <rect width="480" height="300" fill="#f6efe6"/>
+                <rect width="480" height="34" fill="#fff8ef"/>
+                <circle cx="22" cy="17" r="7" fill="#c26a3a"/>
+                <rect x="34" y="12" width="64" height="10" rx="5" fill="#2b1d16"/>
+                <rect x="250" y="13" width="34" height="8" rx="4" fill="#d9c4b0"/>
+                <rect x="292" y="13" width="34" height="8" rx="4" fill="#d9c4b0"/>
+                <rect x="334" y="13" width="34" height="8" rx="4" fill="#d9c4b0"/>
+                <rect x="392" y="9" width="70" height="16" rx="8" fill="#c26a3a"/>
+                <rect x="28" y="62" width="200" height="18" rx="4" fill="#2b1d16"/>
+                <rect x="28" y="86" width="150" height="18" rx="4" fill="#c26a3a"/>
+                <rect x="28" y="114" width="190" height="7" rx="3.5" fill="#bfa58f"/>
+                <rect x="28" y="126" width="160" height="7" rx="3.5" fill="#bfa58f"/>
+                <rect x="28" y="146" width="84" height="24" rx="12" fill="#c26a3a"/>
+                <rect x="120" y="146" width="84" height="24" rx="12" fill="none" stroke="#2b1d16" stroke-width="2"/>
+                <circle cx="360" cy="112" r="72" fill="#d9b38c"/>
+                <circle cx="360" cy="112" r="52" fill="#5b3a29"/>
+                <ellipse cx="360" cy="108" rx="34" ry="30" fill="#2b1d16"/>
+                <path d="M342 100 q18 -14 36 0 q-18 14 -36 0z" fill="#d9b38c" opacity=".8"/>
+                <rect x="404" y="54" width="58" height="22" rx="11" fill="#fff8ef"/>
+                <rect x="268" y="160" width="62" height="22" rx="11" fill="#7a8b6f"/>
+                <rect x="0" y="206" width="480" height="94" fill="#2b1d16"/>
+                <rect x="28" y="220" width="60" height="18" rx="9" fill="#c26a3a"/>
+                <rect x="94" y="220" width="60" height="18" rx="9" fill="#5b3a29"/>
+                <rect x="160" y="220" width="60" height="18" rx="9" fill="#5b3a29"/>
+                <rect x="28" y="250" width="200" height="7" rx="3.5" fill="#d9b38c"/>
+                <rect x="400" y="250" width="52" height="7" rx="3.5" fill="#c26a3a"/>
+                <rect x="28" y="270" width="170" height="7" rx="3.5" fill="#d9b38c"/>
+                <rect x="400" y="270" width="52" height="7" rx="3.5" fill="#c26a3a"/>
+              </svg>
+            </div>
+          </a>
+          <div class="work__body">
+            <p class="work__type">Концепт · кав’ярня</p>
+            <h3>«Мідна турка»</h3>
+            <p>Лендинг кав’ярні з характером: меню з вкладками й цінами, бронювання столика через форму, карта гостя з бонусами, контакти й карта проїзду.</p>
+            <ul class="tags">
+              <li>Меню з вкладками</li><li>Бронювання</li><li>Карта гостя</li><li>Адаптив</li>
+            </ul>
+            <a class="link" href="https://midnaturka.netlify.app/" target="_blank" rel="noopener">Відкрити сайт <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <p class="works__note reveal">Обидва проєкти — концепти, зроблені для портфоліо. Ваш сайт може стати першою реальною роботою в цьому списку.</p>
+    </div>
+  </section>
+
+  <!-- ===== Ціни ===== -->
+  <section class="section" id="prices">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Ціни</p>
+        <h2>Орієнтовна вартість</h2>
+        <p>Точна ціна залежить від обсягу. Називаю її до початку роботи, і вона не змінюється, якщо задача та сама.</p>
+      </div>
+      <div class="grid grid--3 prices">
+        <article class="price reveal">
+          <h3>Правки та адаптив</h3>
+          <p class="price__sum">від <b>500</b> грн</p>
+          <ul>
+            <li>Зміна текстів, цін, фото</li>
+            <li>Новий блок або форма</li>
+            <li>Виправлення помилок верстки</li>
+            <li>Адаптив під телефони — від 700 грн</li>
+          </ul>
+          <a href="#contacts" class="btn btn--ghost btn--full">Описати задачу</a>
+        </article>
+        <article class="price price--main reveal">
+          <p class="price__badge">Найчастіше</p>
+          <h3>Лендинг</h3>
+          <p class="price__sum">від <b>2 000</b> грн</p>
+          <ul>
+            <li>Одна сторінка під ключ</li>
+            <li>Дизайн під ваш стиль</li>
+            <li>Форма заявки</li>
+            <li>Адаптив і швидке завантаження</li>
+            <li>Публікація в інтернеті</li>
+          </ul>
+          <a href="#contacts" class="btn btn--full">Замовити лендинг</a>
+        </article>
+        <article class="price reveal">
+          <h3>Сайт-візитка</h3>
+          <p class="price__sum">від <b>3 500</b> грн</p>
+          <ul>
+            <li>3–5 сторінок</li>
+            <li>Послуги, роботи, контакти</li>
+            <li>Карта й кнопки месенджерів</li>
+            <li>Публікація в інтернеті</li>
+          </ul>
+          <a href="#contacts" class="btn btn--ghost btn--full">Обговорити</a>
+        </article>
+      </div>
+      <p class="prices__note reveal">Домен (адреса на кшталт <code>vash-biznes.com.ua</code>) оплачується окремо, якщо він потрібен. Хостинг на старті можна взяти безкоштовний.</p>
+    </div>
+  </section>
+
+  <!-- ===== Як працюю ===== -->
+  <section class="section section--soft" id="process">
+    <div class="container">
+      <div class="section__head reveal">
+        <p class="eyebrow">Як працюю</p>
+        <h2>Від заявки до готового сайту</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3>Знайомство</h3>
+          <p>Ви пишете, що потрібно. Я ставлю кілька запитань про бізнес, клієнтів і приклади, що подобаються.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3>Ціна і терміни</h3>
+          <p>Називаю точну вартість і дату. Погоджуємо, що саме буде на сайті.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3>Розробка</h3>
+          <p>Показую проміжний результат за посиланням, щоб ви бачили, як рухається робота.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">04</span>
+          <h3>Правки</h3>
+          <p>Вносимо зміни, поки все не буде так, як ви хотіли, в межах погодженого обсягу.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">05</span>
+          <h3>Запуск</h3>
+          <p>Публікую сайт, підключаю форму й домен, пояснюю, як змінювати прості речі самостійно.</p>
+        </li>
+      </ol>
+      <div class="stack reveal">
+        <p>Працюю з:</p>
+        <ul class="tags tags--dark">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Адаптивна верстка</li><li>GitHub Pages</li><li>Netlify</li><li>Форми заявок</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Контакти ===== -->
+  <section class="section section--dark" id="contacts">
+    <div class="container contacts">
+      <div class="contacts__text reveal">
+        <p class="eyebrow eyebrow--light">Контакти</p>
+        <h2>Розкажіть про ваш проєкт</h2>
+        <p>Напишіть, який сайт потрібен або що треба виправити. Відповідаю протягом дня, оцінку роблю безкоштовно.</p>
+      </div>
+      <div class="contacts__list reveal">
+        <a class="contact" href="https://t.me/Eduard54322" target="_blank" rel="noopener">
+          <span class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.3 1.8 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1z"/></svg>
+          </span>
+          <span><small>Telegram</small>@Eduard54322</span>
+        </a>
+        <a class="contact" href="mailto:pironkoveduard2@gmail.com">
+          <span class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM4.6 7 12 11.5 19.4 7H4.6z"/></svg>
+          </span>
+          <span><small>Пошта</small>pironkoveduard2@gmail.com</span>
+        </a>
+        <a class="contact" href="https://github.com/edik0023" target="_blank" rel="noopener">
+          <span class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+          </span>
+          <span><small>GitHub</small>edik0023</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© <span id="year">2026</span> Eduard Pironkov · Веб-розробка</p>
+    <a href="#top">Нагору ↑</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
